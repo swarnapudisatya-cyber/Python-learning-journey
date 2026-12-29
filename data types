@@ -1,0 +1,8 @@
+a=10
+b=12.7
+c="python"
+d=True
+print("integer:",type(a))
+print("float:",type(b))
+print("String:",type(c))
+print("boolean:",type(d))
